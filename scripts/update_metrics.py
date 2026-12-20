@@ -15,6 +15,7 @@ import urllib.request
 
 CMC_URL = "https://pro-api.coinmarketcap.com/v2/cryptocurrency/quotes/latest?slug=flare"
 DEFILLAMA_URL = "https://api.llama.fi/overview/fees/flare?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true"
+DEFILLAMA_REVENUE_URL = DEFILLAMA_URL + "&dataType=dailyRevenue"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "metrics.json")
 
 
@@ -41,14 +42,15 @@ def cmc():
 
 
 def defillama():
-    d = get_json(DEFILLAMA_URL)
+    fees = get_json(DEFILLAMA_URL)
+    rev = get_json(DEFILLAMA_REVENUE_URL)
     return {
-        "fees_24h_usd": d.get("total24h"),
-        "fees_7d_usd": d.get("total7d"),
-        "fees_30d_usd": d.get("total30d"),
-        "revenue_24h_usd": d.get("revenue24h"),
-        "revenue_7d_usd": d.get("revenue7d"),
-        "revenue_30d_usd": d.get("revenue30d"),
+        "fees_24h_usd": fees.get("total24h"),
+        "fees_7d_usd": fees.get("total7d"),
+        "fees_30d_usd": fees.get("total30d"),
+        "revenue_24h_usd": rev.get("total24h"),
+        "revenue_7d_usd": rev.get("total7d"),
+        "revenue_30d_usd": rev.get("total30d"),
     }
 
 
