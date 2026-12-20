@@ -1,0 +1,25 @@
+{
+  "updated_at": "2026-12-20T07:24:14.512422+00:00",
+  "cmc": {
+    "price_usd": 0.004187137451077166,
+    "market_cap_usd": 369074882.2297258,
+    "circulating_supply": 88144916793.87766,
+    "total_supply": 107178369886.06746,
+    "source_time": "2026-12-20T07:23:05.000Z"
+  },
+  "defillama_flare": {
+    "fees_24h_usd": 7638.67,
+    "fees_7d_usd": 95830.69999999998,
+    "fees_30d_usd": 778877.7600000009,
+    "revenue_24h_usd": null,
+    "revenue_7d_usd": null,
+    "revenue_30d_usd": null
+  },
+  "onchain": {
+    "fxrp_minted": null,
+    "fxrp_deployed": null,
+    "flr_burned_total": null,
+    "fire_balance_flr": null,
+    "note": "Pending: contract addresses to be confirmed against Flare developer docs."
+  }
+}
