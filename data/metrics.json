@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T07:26:08.313819+00:00",
+  "updated_at": "2026-12-20T07:29:09.846028+00:00",
   "cmc": {
-    "price_usd": 0.004187788612736157,
-    "market_cap_usd": 369132278.8199769,
+    "price_usd": 0.004187556085959577,
+    "market_cap_usd": 369111782.76660293,
     "circulating_supply": 88144916793.87766,
     "total_supply": 107178369886.06746,
-    "source_time": "2026-12-20T07:25:05.000Z"
+    "source_time": "2026-12-20T07:28:05.000Z"
   },
   "defillama_flare": {
     "fees_24h_usd": 7638.67,
@@ -16,10 +16,11 @@
     "revenue_30d_usd": 89795.52000000002
   },
   "onchain": {
-    "fxrp_minted": null,
+    "fxrp_address": "0xAd552A648C74D49E10027AB8a618A3ad4901c5bE",
+    "fxrp_minted": 146816924.182748,
     "fxrp_deployed": null,
     "flr_burned_total": null,
     "fire_balance_flr": null,
-    "note": "Pending: contract addresses to be confirmed against Flare developer docs."
+    "note": "FXRP minted read on-chain. Deployed, burned and FIRE balance still need contract addresses."
   }
 }
