@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T06:29:31.978447+00:00",
+  "updated_at": "2026-12-28T17:47:22.047169+00:00",
   "cmc": {
-    "price_usd": 0.003886068485731746,
-    "market_cap_usd": 342758506.7212053,
-    "circulating_supply": 88201869828.0002,
-    "total_supply": 107231841576.14355,
-    "source_time": "2026-12-28T06:28:05.000Z"
+    "price_usd": 0.003840420771745531,
+    "market_cap_usd": 338732292.99428785,
+    "circulating_supply": 88201869828.01073,
+    "total_supply": 107229737692.92188,
+    "source_time": "2026-12-28T17:46:05.000Z"
   },
   "defillama_flare": {
     "fees_24h_usd": 6208.2300000000005,
@@ -17,7 +17,7 @@
   },
   "onchain": {
     "fxrp_address": "0xAd552A648C74D49E10027AB8a618A3ad4901c5bE",
-    "fxrp_minted": 153950991.567263,
+    "fxrp_minted": 154379674.134096,
     "fxrp_deployed": null,
     "flr_burned_total": null,
     "fire_balance_flr": null,
